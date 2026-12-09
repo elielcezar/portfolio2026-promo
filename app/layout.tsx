@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Bricolage_Grotesque, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 
+import WhatsappTracking from "./components/WhatsappTracking/WhatsappTracking";
 import "./globals.css";
 
 // Variável com o eixo opsz: sem ele os títulos saem ~4% mais largos que no
@@ -115,6 +116,7 @@ export default function RootLayout({
             gtag('config', 'G-X9E0GD719W');
           `}
         </Script>
+        <WhatsappTracking />
         {/* Dado estruturado vai direto no HTML (recomendação do Next), sem JS */}
         <script
           type="application/ld+json"

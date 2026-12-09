@@ -1,9 +1,10 @@
+import { WHATSAPP_URL } from "@/lib/contact";
 import "./WhatsappButton.css";
 
 export default function WhatsappButton() {
     return (
-        <div className="btn-circle">
-            <a href="https://wa.me/5541999631609" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">            
+        <div className="btn-circle" data-wa-local="botao-flutuante">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
                 <svg 
                     width="100%" 
                     height="100%" 

@@ -150,6 +150,7 @@ export default function Header() {
         aria-modal="true"
         aria-label="Menu"
         inert={!menuOpen}
+        data-wa-local="menu-mobile"
       >
         <button ref={closeRef} type="button" className="mobile-menu-close" aria-label="Fechar menu" onClick={closeMenu}>
           <IconClose size={22} />
