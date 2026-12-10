@@ -6,22 +6,7 @@ const facts = [
   { label: "Pós-graduação", value: "Software para Dispositivos Móveis - UTFPR" },
 ];
 
-const differentials = [
-  {
-    title: "Design e código com uma só pessoa",
-    text: "Eu crio o design e eu mesmo programo. Agilidade e eficiência garantidas, nada se perde no caminho entre o designer e o programador.",
-  },
-  {
-    title: "Projeto de ponta a ponta",
-    text: "Da ideia aos requisitos, do design à publicação no servidor. Você não precisa coordenar ninguém.",
-  },
-  {
-    title: "Você fala direto comigo",
-    text: "Sem intermediários: quem conversa com você é quem faz o seu site.",
-  },
-];
-
-const tools = ["Figma", "Photoshop", "Illustrator", "WordPress", "Drupal", "JavaScript", "CSS", "HTML", "React", "Next.js", "Vue.js", "Tailwind", "Node.js", "PHP", "Node.js", "MySQL", "Google Ads"];
+const tools = ["Figma", "Photoshop", "Illustrator", "WordPress", "Drupal", "JavaScript", "CSS", "HTML", "React", "Next.js", "Vue.js", "Tailwind", "Node.js", "PHP", "MySQL", "Google Ads"];
 
 export default function About() {
   return (
@@ -36,6 +21,16 @@ export default function About() {
             sizes="(min-width: 900px) 420px, 360px"
             className="about-photo"
           />
+        </div>
+
+        <div className="about-main">
+          <h2 className="section-title">Olá! Meu nome é Eliel. Eu serei o responsável pelo seu projeto.</h2>
+
+          <div className="about-text">
+            <p>Sou formado em <strong>Design Gráfico</strong> pela UTFPR, tenho <strong>Pós-graduação em Desenvolvimento de Software para Dispositivos Móveis</strong> e trabalho há mais de 15 anos com desenvolvimento web.</p>
+            <p>Já desenvolvi projetos para como <strong>Assaí, McDonald&apos;s, Muffato, Lojas Americanas, Rede RPC e Subway</strong>. Agora coloco essa experiência a serviço de quem está construindo o próprio negócio.</p>
+            <p>Eu crio o design e eu mesmo programo. Agilidade e eficiência garantidas, nada se perde no caminho entre o designer e o programador. Da ideia aos requisitos, do design à publicação no servidor. Você não precisa coordenar ninguém.</p>
+          </div>
 
           <div className="about-facts">
             {facts.map((fact) => (
@@ -45,30 +40,9 @@ export default function About() {
               </div>
             ))}
           </div>
-        </div>
-
-        <div className="about-main">
-          <h2 className="section-title">Olá! Meu nome é Eliel</h2>
-
-          <div className="about-text">
-            <p>Sou formado em <strong>Design Gráfico</strong> pela UTFPR, tenho <strong>Pós-graduação em Desenvolvimento de Software para Dispositivos Móveis</strong> e trabalho há mais de 15 anos com desenvolvimento web.</p>
-            <p>Já desenvolvi projetos para como <strong>Assaí, McDonald&apos;s, Muffato, Lojas Americanas, Rede RPC e Subway</strong>. Agora coloco essa experiência a serviço de quem está construindo o próprio negócio.</p>
-          </div>
-
-          <div className="about-differentials">
-            {differentials.map((item, i) => (
-              <div key={item.title} className="about-differential">
-                <span className="about-differential-number">{String(i + 1).padStart(2, "0")}</span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
-              </div>
-            ))}
-          </div>
 
           <div className="about-tools">
-            <span className="about-tools-label">Ferramentas que uso</span>
+            <span className="about-tools-label">Tecnologias que uso</span>
             <ul>
               {tools.map((tool) => (
                 <li key={tool}>{tool}</li>

@@ -221,7 +221,7 @@
   font-family: var(--font-display);
   font-size: clamp(30px, 3vw, 40px);
   line-height: 1.05;
-  font-weight: 700;
+  font-weight: 900;
   letter-spacing: -0.03em;
 }
 

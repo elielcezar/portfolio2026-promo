@@ -28,7 +28,7 @@
 .contact h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 900;
   font-size: clamp(44px, 6vw, 88px);
   line-height: 0.98;
   letter-spacing: -0.035em;

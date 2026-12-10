@@ -1,4 +1,4 @@
-/* Uma coluna no mobile; 1/3 + 2/3 a partir de 900px */
+/* Uma coluna no mobile; foto (1/3) + textos (2/3) a partir de 900px */
 .about {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -14,9 +14,6 @@
 
 .about-side {
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
 
 .about-photo {
@@ -26,19 +23,25 @@
   border-radius: 28px;
 }
 
-/* Com as colunas empilhadas (tablet) a foto retrato passaria de 1200px de
-   altura sem esse limite */
+/* Com as colunas empilhadas (tablet e celular) a foto retrato passaria de
+   1200px de altura sem esse limite */
 @media (max-width: 899px) {
   .about-photo {
     max-width: 360px;
   }
 }
 
-/* Um card por linha, na largura toda da coluna */
+/* Formação e pós lado a lado, abaixo do último parágrafo; um por linha no celular */
 .about-facts {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .about-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .about-fact {
@@ -82,47 +85,6 @@
 
 .about-text p {
   margin: 0;
-}
-
-.about-differentials {
-  display: flex;
-  flex-direction: column;
-  border-top: 1px solid var(--line);
-}
-
-.about-differential {
-  display: flex;
-  gap: 20px;
-  padding: 22px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.about-differential > div {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.about-differential-number {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--text-3);
-  padding-top: 4px;
-}
-
-.about-differential h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 22px;
-  letter-spacing: -0.01em;
-}
-
-.about-differential p {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--text-2);
 }
 
 .about-tools {

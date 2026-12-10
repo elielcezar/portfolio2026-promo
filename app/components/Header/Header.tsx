@@ -102,7 +102,7 @@ export default function Header() {
       <div className="container header-bar">
         <a href="#topo" className="logo">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/mascote-animado.svg" alt="" width={34} height={36} className="logo-mark" />
+          <img src="/images/mascote-animado-natal.svg" alt="" width={45} height={46} className="logo-mark logo-mark-natal" />
           <span className="logo-name">Eliel Cezar</span>
         </a>
 

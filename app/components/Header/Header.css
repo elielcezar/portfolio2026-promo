@@ -54,6 +54,15 @@
   height: 36px;
 }
 
+/* Versão de Natal: o gorro sai do corpo para cima e para a esquerda. A imagem
+   é maior (o corpo ocupa 143 dos 180 de altura do viewBox) e as margens
+   negativas puxam o gorro para fora, mantendo o corpo amarelo no mesmo
+   tamanho e lugar do mascote normal, sem mexer no alinhamento do header */
+.logo-mark-natal {
+  height: 45px;
+  margin: -9px 0 0 -10px;
+}
+
 .logo-name {
   font-family: var(--font-display);
   font-weight: 700;

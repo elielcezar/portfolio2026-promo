@@ -1,21 +1,13 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Bricolage_Grotesque, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 
 import WhatsappTracking from "./components/WhatsappTracking/WhatsappTracking";
 import "./globals.css";
 
-// Variável com o eixo opsz: sem ele os títulos saem ~4% mais largos que no
-// design e quebram linha em lugares diferentes
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
-  axes: ["opsz"],
-  variable: "--font-bricolage",
-});
-
+// Variável (todos os pesos): é a fonte do texto e dos títulos (900)
 const hanken = Hanken_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   variable: "--font-hanken",
 });
 
@@ -101,7 +93,7 @@ export default function RootLayout({
   return (
     // As variáveis das fontes ficam no <html> porque os tokens em :root
     // (--font-display etc.) são resolvidos ali, e não no <body>
-    <html lang="pt-BR" className={`${bricolage.variable} ${hanken.variable} ${jetbrains.variable}`}>
+    <html lang="pt-BR" className={`${hanken.variable} ${jetbrains.variable}`}>
       <body>
         {/* Google Analytics */}
         <Script
