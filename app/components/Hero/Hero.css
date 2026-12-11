@@ -85,7 +85,8 @@
   transform: rotate(7deg);
 }
 
-@media (max-width: 767px) {
+/* Some no celular e em qualquer tela vertical (tablet em pé, monitor girado) */
+@media (max-width: 767px), (orientation: portrait) {
   .hero-visual {
     display: none;
   }

@@ -1,0 +1,26 @@
+/* Faixa amarela entre Serviços e Como funciona, no mesmo estilo do Contato */
+.credibility {
+  background: var(--accent);
+}
+
+.credibility-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Sobre o accent o rótulo fica em preto, não no cinza padrão */
+.credibility .eyebrow {
+  color: var(--ink);
+}
+
+.credibility h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(44px, 6vw, 88px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  /* Linhas de tamanho parecido, sem uma palavra sozinha na última */
+  text-wrap: balance;
+}

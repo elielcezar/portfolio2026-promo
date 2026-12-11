@@ -43,7 +43,7 @@ export default function Portfolio() {
       <div className="container">
         <div className="section-head">
           <div className="section-head-main">
-            <h2 className="section-title">Projetos que já saíram do papel</h2>
+            <h2 className="section-title">Muito além de um site bonito: uma estrutura pensada para você vender mais</h2>
           </div>
         </div>
       </div>

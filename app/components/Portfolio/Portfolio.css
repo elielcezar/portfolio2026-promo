@@ -140,6 +140,18 @@
   }
 }
 
+/*
+ * Notebook (1024–1599px): slides de 30% em vez de 20%, então o item ativo fica
+ * 50% maior (3 itens inteiros + as pontas dos vizinhos). O scale continua 1.44;
+ * o espaço vertical para ele crescer acompanha o tamanho novo (1.5×).
+ */
+@media (min-width: 1024px) and (max-width: 1599px) {
+  .portfolio-carousel {
+    --slide: 30%;
+    padding: calc(4.8vw + 18px + var(--shadow-room)) 0;
+  }
+}
+
 .portfolio-window-bar {
   height: 32px;
   flex-shrink: 0;

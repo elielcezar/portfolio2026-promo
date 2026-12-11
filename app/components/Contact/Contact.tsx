@@ -9,7 +9,7 @@ export default function Contact() {
         <div className="contact-text">
           <p className="eyebrow">Contato</p>
           <h2>Vamos tirar seu projeto do papel?</h2>
-          <p className="contact-lead">Me manda uma mensagem contando o que você precisa. A conversa é direto comigo.</p>
+          <p className="contact-lead">Me manda uma mensagem contando o que você precisa, a conversa será rápida e objetiva =)</p>
         </div>
 
         <div className="contact-channels">
