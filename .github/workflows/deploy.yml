@@ -9,6 +9,26 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
+      # Diagnóstico: mostra se o runner do GitHub alcança a VPS antes de tentar
+      # o deploy. Os secrets aparecem mascarados no log, então os testes dizem
+      # só "sim/não" sobre eles. Nunca falha o job.
+      - name: Testar conexão com a VPS
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+          PORT: ${{ secrets.VPS_PORT }}
+        run: |
+          echo "IP público do runner: $(curl -s --max-time 10 https://api.ipify.org || echo '?')"
+          SITE_IP=$(getent hosts elielcezar.com | awk '{print $1}')
+          HOST_IP=$(getent hosts "$HOST" | awk '{print $1}')
+          echo "Host do secret resolve para o IP do site? $([ "$HOST_IP" = "$SITE_IP" ] && echo sim || echo não)"
+          echo "Porta do secret é 22? $([ "$PORT" = "22" ] && echo sim || echo não)"
+          testar() { if timeout 10 bash -c "</dev/tcp/$1/$2" 2>/dev/null; then echo "$3: conecta"; else echo "$3: sem resposta"; fi; }
+          testar "$HOST" "$PORT" "host:porta do secret"
+          testar "$HOST" 22 "host do secret, porta 22"
+          testar "$HOST" 443 "host do secret, porta 443"
+          testar elielcezar.com 22 "elielcezar.com, porta 22"
+          testar elielcezar.com 443 "elielcezar.com, porta 443"
+
       - name: Deploy to VPS
         uses: appleboy/ssh-action@v1.0.3
         with:
