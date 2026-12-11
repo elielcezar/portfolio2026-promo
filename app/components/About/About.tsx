@@ -3,7 +3,7 @@ import "./About.css";
 
 const facts = [
   { label: "Formação", value: "Design Gráfico · UTFPR" },
-  { label: "Pós-graduação", value: "Software para Dispositivos Móveis - UTFPR" },
+  { label: "Pós-graduação", value: "Software para Dispositivos Móveis · UTFPR" },
 ];
 
 const tools = ["Figma", "Photoshop", "Illustrator", "WordPress", "Drupal", "JavaScript", "CSS", "HTML", "React", "Next.js", "Vue.js", "Tailwind", "Node.js", "PHP", "MySQL", "Google Ads"];
@@ -28,7 +28,7 @@ export default function About() {
 
           <div className="about-text">
             <p>Sou formado em <strong>Design Gráfico</strong> pela UTFPR, tenho <strong>Pós-graduação em Desenvolvimento de Software para Dispositivos Móveis</strong> e trabalho há mais de 15 anos com desenvolvimento web.</p>
-            <p>Já desenvolvi projetos para como <strong>Assaí, McDonald&apos;s, Muffato, Lojas Americanas, Rede RPC e Subway</strong>. Agora coloco essa experiência a serviço de quem está construindo o próprio negócio.</p>
+            <p>Já desenvolvi projetos para marcas como <strong>Assaí, McDonald&apos;s, Muffato, Lojas Americanas, Rede RPC e Subway</strong>. Agora coloco essa experiência a serviço de quem está construindo o próprio negócio.</p>
             <p>Eu crio o design e eu mesmo programo. Agilidade e eficiência garantidas, nada se perde no caminho entre o designer e o programador. Da ideia aos requisitos, do design à publicação no servidor. Você não precisa coordenar ninguém.</p>
           </div>
 

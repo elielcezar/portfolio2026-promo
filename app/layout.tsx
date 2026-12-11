@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     default: 'Eliel Cezar - Desenvolvedor Front End & UI Designer - Programador Web',
     template: '%s | Eliel Cezar',
   },
-  description: 'Especialista em desenvolvimento de sites, apps e ecommerce. Melhore o desempenho e design de seu site com um profissional com mais de 15 anos de mercado.',
+  description: 'Especialista em desenvolvimento de sites, apps e e-commerce. Melhore o desempenho e design de seu site com um profissional com mais de 15 anos de mercado.',
   keywords: ['Desenvolvedor Web', 'Front End', 'UI Designer', 'Next.js', 'React', 'Freelancer', 'Curitiba', 'Criação de Sites', 'Programador'],
   authors: [{ name: 'Eliel Cezar', url: 'https://elielcezar.com' }],
   creator: 'Eliel Cezar',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Eliel Cezar - Desenvolvedor Web & UI Designer',
-    description: 'Especialista em desenvolvimento de sites, apps e ecommerce.',
+    description: 'Especialista em desenvolvimento de sites, apps e e-commerce.',
     url: 'https://elielcezar.com',
     siteName: 'Eliel Cezar',
     images: [
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Eliel Cezar',
-    description: 'Especialista em desenvolvimento de sites, apps e ecommerce.',
+    description: 'Especialista em desenvolvimento de sites, apps e e-commerce.',
     images: ['/logo-elielcezar.webp'],
   },
 }

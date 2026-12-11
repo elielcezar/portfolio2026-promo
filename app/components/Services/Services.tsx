@@ -31,7 +31,7 @@ const services = [
       "Site mais rápido no celular e no computador",
       "Ajustes técnicos para aparecer melhor no Google",
       "Campanhas no Google Ads",
-      "Relatórios de resultado no Google Data Studio",
+      "Relatórios de resultado no Looker Studio (antigo Data Studio)",
     ],
   },
   {

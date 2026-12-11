@@ -8,15 +8,15 @@ import "./Faq.css";
 const questions = [
   {
     question: "Quanto custa um site?",
-    answer: "Depende da complexidade: uma landing page é simples e rápida de fazer, um site institucional leva um pouco mais de tempo e um e-commerce é algo complexo. Mas, em geral, a partir de R$500,00 já é possível desenvolver um projeto para o seu negócio.",
+    answer: "Depende da complexidade: uma landing page é simples e rápida de fazer, um site institucional leva um pouco mais de tempo e um e-commerce é algo complexo. Mas, em geral, a partir de R$ 500,00 já é possível desenvolver um projeto para o seu negócio.",
   },
   {
     question: "Em quanto tempo o site fica pronto?",
-    answer: "Sites institucionais simples geralmente ficam prontos entre 3 a 5 dias, enquanto projetos mais elaborados podem levar até 1 mês. O prazo exato você fica sabendo ao final da nossa primeira reunião, após entendermos o que você e sua empresa precisam. ",
+    answer: "Sites institucionais simples geralmente ficam prontos entre 3 e 5 dias, enquanto projetos mais elaborados podem levar até 1 mês. O prazo exato você fica sabendo ao final da nossa primeira reunião, depois que eu entender o que você e sua empresa precisam.",
   },
   {
     question: "O site será responsivo (mobile)?",
-    answer: "Sim! Todos os nossos sites são 100% responsivos, ou seja, se adaptam perfeitamente a qualquer dispositivo: celulares, tablets, notebooks e desktops. Isso é essencial para uma boa experiência do usuário e para o SEO.",
+    answer: "Sim! Todos os sites que eu desenvolvo são 100% responsivos, ou seja, se adaptam perfeitamente a qualquer dispositivo: celulares, tablets, notebooks e desktops. Isso é essencial para uma boa experiência do usuário e para o SEO.",
   },
   {
     question: "Preciso entender de tecnologia?",
@@ -32,7 +32,7 @@ const questions = [
   },
   {
     question: "Como funciona o suporte após a entrega?",
-    answer: "Eu ofereço 90 dias de suporte gratuito após a entrega para ajustes e dúvidas em em todos os projetos que desenvolvo. Após esse período, se você achar necessário, podemos combinar um plano de manutenção mensal.",
+    answer: "Eu ofereço 90 dias de suporte gratuito após a entrega para ajustes e dúvidas em todos os projetos que desenvolvo. Após esse período, se você achar necessário, podemos combinar um plano de manutenção mensal.",
   }
 ];
 
