@@ -104,7 +104,7 @@ export const portfolioItems: PortfolioItem[] = [
     thumbWidth: 900,
     thumbHeight: 639,
     images: [`${SITES}/oceanico.jpg`],
-    description: '<p>Site para promoção de curso sobre produção de conteúdos longos usando IA.</p>',
+    description: '<p>Site para promoção de curso sobre produção de conteúdos longos usando IA. Um método editorial para especialistas, profissionais liberais e comunicadores de marca transformarem conhecimento em conteúdo longo.</p>',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://www.conteudooceanico.com.br/',
   },
