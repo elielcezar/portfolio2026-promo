@@ -61,6 +61,18 @@ export const portfolioItems: PortfolioItem[] = [
     link: 'https://contravencao.com/',
   },
   {
+    id: 'site-saturnv',
+    title: 'Saturn V',
+    category: 'Scrollytelling',
+    thumb: `${SITES}/saturnv-thumb.webp`,
+    thumbWidth: 900,
+    thumbHeight: 639,
+    images: [`${SITES}/saturnv-1.webp`, `${SITES}/saturnv-2.webp`, `${SITES}/saturnv-3.webp`, `${SITES}/saturnv-4.webp`],
+    description: '<p>A história do lançamento do foguete Saturn V contada em forma de <strong>scrollytelling</strong>. São 12 capítulos de scroll, do pré-amanhecer na Plataforma até a amerissagem no Pacífico, enquanto uma cena 3D em tempo real acompanha a história. </p>',
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    link: 'https://ecwd.cloud/saturnv/',
+  },
+  {
     id: 'site-retail',
     title: 'Retail Media Assaí',
     category: 'Portal',
