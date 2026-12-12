@@ -8,7 +8,7 @@ import "./Faq.css";
 const questions = [
   {
     question: "Quanto custa um site?",
-    answer: "Depende da complexidade: uma landing page é simples e rápida de fazer, um site institucional leva um pouco mais de tempo e um e-commerce é algo complexo. Mas, em geral, a partir de R$ 500,00 já é possível desenvolver um projeto para o seu negócio.",
+    answer: "Depende da complexidade: uma landing page é simples e rápida de fazer, um site institucional leva um pouco mais de tempo e um e-commerce é algo complexo. Mas, em geral, a partir de R$ 490,00 já é possível desenvolver um projeto para o seu negócio.",
   },
   {
     question: "Em quanto tempo o site fica pronto?",
